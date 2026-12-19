@@ -1,6 +1,6 @@
 # Ideoversity Full-Stack Projects
 
-A collection of **12 front-end projects** built during the Ideoversity Full-Stack Development Course (2026). Each project demonstrates practical skills in HTML, CSS, and JavaScript — from responsive layouts and UI cloning to interactive logic, animations, and accessibility compliance.
+A collection of **12 front-end projects** built during the Ideoversity Full-Stack Development Course (2026). Each project demonstrates practical skills in HTML, CSS, and JavaScript: from responsive layouts and UI cloning to interactive logic, animations, and accessibility compliance.
 
 These projects were originally single-file assignments. They have since been **refactored into production-ready folder structures** with separated HTML/CSS/JS files, cross-browser fixes, and resolved accessibility errors.
 
@@ -32,7 +32,7 @@ These projects were originally single-file assignments. They have since been **r
 | 11 | **Sky Day-to-Night** | [View Live](https://ahmedabbas52233-a11y.github.io/ideoversity-fullstack-projects/sky-day-to-night/) | CSS animations & atmosphere | Randomized star generation, smooth gradient transitions, interactive slider |
 | 12 | **Tic-Tac-Toe** | [View Live](https://ahmedabbas52233-a11y.github.io/ideoversity-fullstack-projects/tic-tac-toe/) | Game logic & state management | Win detection (8 combinations), draw handling, score tracking, winning line highlight |
 
-> **Note:** Click any "View Live" link to see the project running in your browser. Each project is self-contained — no build step required.
+> **Note:** Click any "View Live" link to see the project running in your browser. Each project is self-contained: no build step required.
 
 ---
 
@@ -142,7 +142,7 @@ ideoversity-fullstack-projects/
     └── script.js
 ```
 
-Each folder is **self-contained** — open `index.html` in any browser to run.
+Each folder is **self-contained**: open `index.html` in any browser to run.
 
 ---
 
@@ -199,7 +199,7 @@ The following projects are **UI clones for educational and portfolio purposes on
 
 ## 📝 License
 
-MIT License — see [LICENSE](LICENSE) for full text.
+MIT License: see [LICENSE](LICENSE) for full text.
 
 ---
 
